@@ -3,23 +3,23 @@
   "tables": {
     "artists": {
       "rows": 276,
-      "sha256": "530018c5b35175f5b5bbb8f8ae9dfbeb3b4ed4771bb662e02a94278073e9f7ed"
+      "sha256": "099c9f5d4f16196bbbf597610c8504313acf017ff4c151aff9b134d5ae0ab3e4"
     },
     "bili": {
-      "rows": 247,
-      "sha256": "32ce886d0c13c09580b79cb6f810a95362d98e94cf625dbb4f4c888a7b23baae"
+      "rows": 248,
+      "sha256": "1ee87d09a00f5ac175a59044fdc4d8608a93eb250f70986ee86d2465619262e9"
     },
     "bili_mid": {
-      "rows": 1210,
-      "sha256": "1eb9cc02e40776547eb240cea173a1d14c8e2af1d89229c0624bfee632188ca9"
+      "rows": 1211,
+      "sha256": "a5ec290da90717e56bbaad3def14c0601b68ca917db8f0b10181d4aa4a81a3df"
     },
     "bili_seen": {
       "rows": 242,
       "sha256": "b8195d4cb74b8aef4bc0d3a2c6560c6e909639b513961a95d359acefb478ce21"
     },
     "events": {
-      "rows": 1472,
-      "sha256": "6364e8e2b973823a68ae04f86890474b5896a1629051b3a398edf186c8ede997"
+      "rows": 1620,
+      "sha256": "a3ad32e08cd97873324e004fb412c3ee91e1b400cfd8be3fd4ef8bf8086ed4c1"
     },
     "members": {
       "rows": 6669,
@@ -30,12 +30,12 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "releases": {
-      "rows": 6110,
-      "sha256": "806d96232eae768e28e4ad11a61c199e4dd803dd732d9c0d6ca7220cd86d90c7"
+      "rows": 6113,
+      "sha256": "fa0206b0c7c90995544d1c632d126f165bcc99de5c45a0d66adbcb3d1fe196f5"
     },
     "tracks": {
-      "rows": 16940,
-      "sha256": "21da6c12551bfb7a1aafeee6d524061ffeab539e78957a65432f4a31c151a81a"
+      "rows": 16955,
+      "sha256": "37f89a70f782b6c0bb3075c52c9dca758598644133a07ad31787344c01a87066"
     }
   }
 }
