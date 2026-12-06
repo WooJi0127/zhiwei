@@ -18,8 +18,8 @@
       "sha256": "b8195d4cb74b8aef4bc0d3a2c6560c6e909639b513961a95d359acefb478ce21"
     },
     "events": {
-      "rows": 1883,
-      "sha256": "4ea153b96c587cde1199ef1050ad67485ccd0227460f89e3b00219925ed8c8d4"
+      "rows": 2035,
+      "sha256": "e74008d7153650ceb6e48f6fdcdae89d9f4cd3804cf765d1c7abc0a9f708ee54"
     },
     "members": {
       "rows": 6669,
@@ -31,7 +31,7 @@
     },
     "releases": {
       "rows": 6132,
-      "sha256": "5844808b5c2a5e81887246fd13aca4915e502191c226224209a7c39f3487912c"
+      "sha256": "c377df6a03493f32cb3802c5ba83eca5e373b6f5998461f68f9f2fc1fe2f9b9f"
     },
     "tracks": {
       "rows": 17098,
