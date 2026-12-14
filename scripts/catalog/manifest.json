@@ -6,12 +6,12 @@
       "sha256": "857226504b7295d40501af12d2924d54b8e117e2100d7c3c87936a3ef8a2f7c0"
     },
     "bili": {
-      "rows": 253,
-      "sha256": "a76a4d2925f0b14a8e660ad5841ba43a58efda878173ec922fbfacd1e08b16a5"
+      "rows": 256,
+      "sha256": "5b45b3743f6abcd3881774e64606a9b11d007911870a7eb68f43c5f79eb913a1"
     },
     "bili_mid": {
-      "rows": 1212,
-      "sha256": "36697ed2143dbe96bbee6ee12513a972f2b2eee92d202280f96c07aa3bac7eea"
+      "rows": 1213,
+      "sha256": "b1636e1d9ab62c1c94099bebcf5702a89d4ce0f1c8a9df9cf5c9220868f34f92"
     },
     "bili_seen": {
       "rows": 242,
