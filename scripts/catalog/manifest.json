@@ -3,7 +3,7 @@
   "tables": {
     "artists": {
       "rows": 281,
-      "sha256": "f8444e29958a385d3c615fa39961e2c97905710cf6782c3fbcf163fac60d316c"
+      "sha256": "637d80ca3fad6697a20af97125ad9d36116835db822464e9f0f257ac43d08fed"
     },
     "bili": {
       "rows": 258,
@@ -18,8 +18,8 @@
       "sha256": "b8195d4cb74b8aef4bc0d3a2c6560c6e909639b513961a95d359acefb478ce21"
     },
     "events": {
-      "rows": 4268,
-      "sha256": "745b5a7cff8519132ef1c24933e16311ac73b59b0afb71bfa476ad0fc9cd0c41"
+      "rows": 4422,
+      "sha256": "8f101dd8fa631247a504124fb47c6df663a546986c467abc8d0b2f466fbc2126"
     },
     "members": {
       "rows": 6669,
@@ -31,7 +31,7 @@
     },
     "releases": {
       "rows": 6198,
-      "sha256": "3f6929b41e103c0d396459d6eb3272cbc4dff7f11177175ad0a1f4317f292343"
+      "sha256": "ec1b9efd5546b7d2fc8a8b779055561943e978ac73a67e6444776af44ee32553"
     },
     "tracks": {
       "rows": 17311,
